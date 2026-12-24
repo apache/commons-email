@@ -50,6 +50,7 @@ class IDNEmailAddressConverterTest {
     void testIDNEmailAddressToAsciiConversion() {
         assertEquals("noreply@xn--dmin-moa0i.example", idnEmailConverter.toASCII(AUSTRIAN_IDN_EMAIL_ADDRESS));
         assertEquals("noreply@xn--h1alffa9f.xn--h1aegh.museum", idnEmailConverter.toASCII(RUSSIAN_IDN_EMAIL_ADDRESS));
+        assertEquals("\"user@dept\"@xn--dmin-moa0i.example", idnEmailConverter.toASCII("\"user@dept\"@d\u00F6m\u00E4in.example"));
     }
 
     @Test
