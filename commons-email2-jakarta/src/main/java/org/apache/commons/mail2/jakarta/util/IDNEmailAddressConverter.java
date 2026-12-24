@@ -73,7 +73,7 @@ public class IDNEmailAddressConverter {
     }
 
     private String toString(final String email, final Function<String, String> converter) {
-        final int idx = email == null ? -1 : email.indexOf('@');
+        final int idx = email == null ? -1 : email.lastIndexOf('@');
         if (idx < 0) {
             return email;
         }
