@@ -55,7 +55,7 @@ Documentation
 -------------
 
 More information can be found on the [Apache Commons Email Parent POM homepage](https://commons.apache.org/proper/commons-email).
-The [Javadoc](https://commons.apache.org/proper/commons-email/apidocs) can be browsed.
+The Javadoc can be browsed.
 Questions related to the usage of Apache Commons Email Parent POM should be posted to the [user mailing list](https://commons.apache.org/mail-lists.html).
 
 Getting the latest release
